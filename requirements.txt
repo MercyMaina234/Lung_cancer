@@ -1,8 +1,10 @@
 streamlit
-joblib
-scikit-learn
 pandas
 numpy
+scikit-learn
+joblib
 opencv-python
 matplotlib
 seaborn
+google-generativeai
+inference-sdk
